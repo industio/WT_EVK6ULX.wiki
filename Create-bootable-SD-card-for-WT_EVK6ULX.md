@@ -1,6 +1,6 @@
 
 # 1.Download prebuild files
-* **For WT-SOM6ULX-Y2D256N256- version**
+* **For WT-SOM6ULX-Y2-D256N256- version**
 
    Download zImage,dtb and u-boot:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/nand-boot/zImage`  
@@ -11,7 +11,7 @@
    Download script:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/SCRIPTS/mk_sdcard_update_nand.sh` 
  
-* **For WT-SOM6ULX-Y2- D256E8G- version**  
+* **For WT-SOM6ULX-Y2-D256E8G- version**  
  
    Download zImage,dtb and u-boot:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/emmc-boot/zImage`  
@@ -23,10 +23,10 @@
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/SCRIPTS/mk_sdcard_update_emmc.sh` 
 
 # 2.Create bootable SD card for Nand Flash version SOM  
-* **For WT-SOM6ULX-Y2D256N256- version**  
+* **For WT-SOM6ULX-Y2-D256N256- version**  
 
    Run download commands on Ubuntu:  
-   `sudo fdisk -l `  #check the sd card's device name  ,for example /dev/sdb  
+   `sudo fdisk -l `     #check the sd card's device name  ,for example /dev/sdb  
    To ensure that the sd card is not automatically mounted to the system, first execute the following command:  
    `sudo umount /dev/sdb`  
    `sudo umount /dev/sdb1 `  
@@ -43,7 +43,7 @@
 * **For WT-SOM6ULX-Y2D256N256- version**  
   
    Run download commands on Ubuntu:   
-   `sudo fdisk -l `  #check the sd card's device name  ,for example /dev/sdb  
+   `sudo fdisk -l `      #check the sd card's device name  ,for example /dev/sdb  
    To ensure that the sd card is not automatically mounted to the system, first execute the following command:  
    `sudo umount /dev/sdb`  
    `sudo umount /dev/sdb1 `  
