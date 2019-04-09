@@ -40,7 +40,7 @@
   2. The FAT partition of the default SD card is only 500MB. If the content of the SD card is large, you can adjust the partition size, modify the FAT size, and modify the FAT_SIZE in the corresponding script.  
 
 # 3.Create bootable SD card for EMMC version SOM  
-* **For WT-SOM6ULX-Y2D256N256- version**  
+* **For WT-SOM6ULX-Y2-D256N256- version**  
   
    Run download commands on Ubuntu:   
    `sudo fdisk -l `      #check the sd card's device name  ,for example /dev/sdb  
