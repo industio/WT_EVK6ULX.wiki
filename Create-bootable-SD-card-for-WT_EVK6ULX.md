@@ -35,6 +35,7 @@
    `sudo umount /dev/sdb1 `  
    `sudo umount /dev/sdb2 `  
    Run the script:  
+   `mv u-boot-D256N256.imx-nand u-boot-imx6ull14x14evk.imx-sd`  
    `sudo ./mk_sdcard_update_nand.sh  /dev/sdb   `  
    Type y and press Enter , waiting for completion   
 
@@ -51,7 +52,8 @@
    `sudo umount /dev/sdb`  
    `sudo umount /dev/sdb1 `  
    `sudo umount /dev/sdb2 `  
-   Run the script:   
+   Run the script:  
+   `mv u-boot-D256E8G.imx-emmc u-boot-imx6ull14x14evk.imx-sd`   
    `sudo ./mk_sdcard_update_emmc.sh  /dev/sdb`  
    Type y and press Enter , waiting for completion  
 
