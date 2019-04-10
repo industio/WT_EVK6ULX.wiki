@@ -8,7 +8,7 @@
    Download zImage,dtb and u-boot:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/zImage`  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/imx6ull-14x14-evk.dtb`  
-   `https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/u-boot-D256N256.imx-nand`  
+   `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/sdcard-boot/evk-nand/u-boot-D256N256.imx-nand`  
    Download rootfs:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/ROOTFS/rootfs.tar.bz2`  
    Download script:  
