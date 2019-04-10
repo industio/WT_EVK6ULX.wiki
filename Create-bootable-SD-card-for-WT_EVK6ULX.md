@@ -2,6 +2,9 @@
 # 1.Download prebuild files
 * **For WT-SOM6ULX-Y2-D256N256- version**
 
+   Make a working directory:  
+   `mkdir do_sdcard_boot`  
+   `cd do_sdcard_boot`  
    Download zImage,dtb and u-boot:  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/nand-boot/zImage`  
    `wget https://github.com/industio/WT_EVK6ULX/raw/master/IMAGE/nand-boot/imx6ull-14x14-evk.dtb`  
