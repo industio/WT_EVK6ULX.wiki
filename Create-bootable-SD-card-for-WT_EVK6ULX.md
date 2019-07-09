@@ -38,7 +38,7 @@
    `mv u-boot-D256N256.imx-nand u-boot-imx6ull14x14evk.imx-sd`  
    `sudo ./mk_sdcard_update_nand.sh  /dev/sdb   `  
    Type y and press Enter , waiting for completion   
-   If > read: Illegal option -t> error occured, please run the following command and retry:   
+   If “read: Illegal option -t” error occured, please run the following command and retry:   
    `sudo bash ./mk_sdcard_update_nand.sh`   
 
   **Note:** 
@@ -58,6 +58,8 @@
    `mv u-boot-D256E8G.imx-emmc u-boot-imx6ull14x14evk.imx-sd`   
    `sudo ./mk_sdcard_update_emmc.sh  /dev/sdb`  
    Type y and press Enter , waiting for completion  
+   If “read: Illegal option -t” error occured, please run the following command and retry:   
+   `sudo bash ./mk_sdcard_update_nand.sh`   
 
 
 # 4.Boot from SD card  
